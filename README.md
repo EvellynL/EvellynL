@@ -1,6 +1,9 @@
-## Olá! Eu sou a Evellyn 👋
+## Hi! I'm Evellyn 👋
 
-- 👩‍🎓 Acadêmica de Eng. de Controle e Automação na UEA-EST
+- 👩‍🎓 Control and Automation Engineering student at UEA-EST (Brazil)
+- STEM CRIAR member
+
+📫 evellserrao@icloud.com
 
 [![Linkdin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evellyn-lindoso-serrão-1a5389236/)
 ![JAVASCRIPT](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
